@@ -3,7 +3,7 @@ const campoSenha = document.querySelector("#campo-senha");
 const botoes = document.querySelectorAll(".parametro-senha__botao");
 const checkbox = document.querySelectorAll(".checkbox");
 const forcaSenha = document.querySelector(".forca");
-const valorEntropia = document.querySelector('#entropia');
+const valorEntropia = document.querySelector("#entropia");
 
 let tamanhoSenha = 12;
 numeroSenha.textContent = tamanhoSenha;
@@ -47,6 +47,7 @@ function gerarSenha() {
 
     if (caracteres.length === 0) {
         campoSenha.value = "";
+        valorEntropia.textContent = "Selecione pelo menos uma característica para gerar a senha.";
         return;
     }
 
@@ -60,6 +61,7 @@ function gerarSenha() {
     campoSenha.value = senha;
 
     classificarSenha();
+    calculaEntropia(caracteres.length);
 }
 
 function classificarSenha() {
@@ -79,12 +81,10 @@ function classificarSenha() {
     } else {
         forcaSenha.classList.add("fraca");
     }
-
 }
 
-gerarSenha();
-calculaEntropia(alfabeto.length);
 function calculaEntropia(tamanhoAlfabeto) {
+
     let entropia = tamanhoSenha * Math.log2(tamanhoAlfabeto);
 
     valorEntropia.textContent =
@@ -92,3 +92,5 @@ function calculaEntropia(tamanhoAlfabeto) {
         Math.floor((2 ** entropia) / (100e6 * 60 * 60 * 24)) +
         " dias para descobrir essa senha.";
 }
+
+gerarSenha();
