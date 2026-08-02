@@ -1,82 +1,94 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerador de Senhas</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
 
-    <title>Gerador de senha</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <section class="conteudo">
 
-        <div class="conteudo-titulo">
-            <h2 class="titulo-principal">Gerador de senhas</h2>
-            <h3 class="titulo-secundario">Gere instantaneamente uma senha aleatória e segura</h3>
-        </div>
+<section class="conteudo">
 
-        <div class="conteudo-senha">
-            <label for="campo-senha">Senha</label>
-            <input type="text" id="campo-senha" readonly>
-        </div>
+    <div class="conteudo-titulo">
+        <h1 class="titulo-principal">Gerador de Senhas</h1>
+        <h2 class="titulo-secundario">
+            Gere instantaneamente uma senha aleatória e segura
+        </h2>
+    </div>
 
-        <div class="parametro">
+    <div class="conteudo-senha">
+        <label for="campo-senha">Senha</label>
+        <input type="text" id="campo-senha" readonly>
+    </div>
 
-            <h3 class="parametro-titulo">Personalize sua senha</h3>
+    <section class="parametro">
 
-            <div class="parametro-coluna__senha">
+        <h3 class="parametro-titulo">Personalize sua senha</h3>
 
-                <div class="parametro-senha">
-                    <h4 class="parametro-senha__titulo">Número de caracteres</h4>
+        <div class="parametro-coluna__senha">
 
-                    <div class="parametro-senha-botoes">
-                        <button class="parametro-senha__botao">-</button>
+            <div class="parametro-senha">
 
-                        <p class="parametro-senha__texto">12</p>
+                <h4 class="parametro-senha__titulo">
+                    Número de caracteres
+                </h4>
 
-                        <button class="parametro-senha__botao">+</button>
-                    </div>
-                </div>
+                <div class="parametro-senha-botoes">
 
-                <div class="parametro-senha">
+                    <button class="parametro-senha__botao">−</button>
 
-                    <h4 class="parametro-senha__titulo">Características da senha</h4>
+                    <p class="parametro-senha__texto">12</p>
 
-                    <div class="parametro-senha-checkbox">
-                        <input type="checkbox" class="checkbox" checked>
-                        <label>Letras maiúsculas</label>
-                    </div>
-
-                    <div class="parametro-senha-checkbox">
-                        <input type="checkbox" class="checkbox" checked>
-                        <label>Letras minúsculas</label>
-                    </div>
-
-                    <div class="parametro-senha-checkbox">
-                        <input type="checkbox" class="checkbox" checked>
-                        <label>Números</label>
-                    </div>
-
-                    <div class="parametro-senha-checkbox">
-                        <input type="checkbox" class="checkbox">
-                        <label>Símbolos</label>
-                    </div>
+                    <button class="parametro-senha__botao">+</button>
 
                 </div>
 
-                <div class="parametro-senha">
-                    <h4 class="parametro-senha__titulo">Força da senha</h4>
+            </div>
 
-                    <div class="barra"></div>
-                    <div class="forca forte"></div>
+            <div class="parametro-senha">
 
+                <h4 class="parametro-senha__titulo">
+                    Características da senha
+                </h4>
+
+                <div class="parametro-senha-checkbox">
+                    <input type="checkbox" class="checkbox" checked>
+                    <label>Letras maiúsculas</label>
                 </div>
+
+                <div class="parametro-senha-checkbox">
+                    <input type="checkbox" class="checkbox" checked>
+                    <label>Letras minúsculas</label>
+                </div>
+
+                <div class="parametro-senha-checkbox">
+                    <input type="checkbox" class="checkbox" checked>
+                    <label>Números</label>
+                </div>
+
+                <div class="parametro-senha-checkbox">
+                    <input type="checkbox" class="checkbox">
+                    <label>Símbolos</label>
+                </div>
+
+            </div>
+
+            <div class="parametro-senha">
+
+                <h4 class="parametro-senha__titulo">
+                    Força da senha
+                </h4>
+
+                <div class="barra"></div>
+                <div class="forca forte"></div>
 
             </div>
 
@@ -84,7 +96,9 @@
 
     </section>
 
-    <script src="main.js"></script>
-</body>
+</section>
 
+<script src="main.js"></script>
+
+</body>
 </html>
