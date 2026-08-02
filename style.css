@@ -190,3 +190,9 @@ label{
     }
 
 }
+
+.entropia{
+    margin-top: 16px;
+    font-size: 18px;
+    color: var(--branco);
+}

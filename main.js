@@ -3,6 +3,7 @@ const campoSenha = document.querySelector("#campo-senha");
 const botoes = document.querySelectorAll(".parametro-senha__botao");
 const checkbox = document.querySelectorAll(".checkbox");
 const forcaSenha = document.querySelector(".forca");
+const valorEntropia = document.querySelector('#entropia');
 
 let tamanhoSenha = 12;
 numeroSenha.textContent = tamanhoSenha;
@@ -82,3 +83,12 @@ function classificarSenha() {
 }
 
 gerarSenha();
+calculaEntropia(alfabeto.length);
+function calculaEntropia(tamanhoAlfabeto) {
+    let entropia = tamanhoSenha * Math.log2(tamanhoAlfabeto);
+
+    valorEntropia.textContent =
+        "Um computador pode levar até " +
+        Math.floor((2 ** entropia) / (100e6 * 60 * 60 * 24)) +
+        " dias para descobrir essa senha.";
+}
